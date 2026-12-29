@@ -494,6 +494,7 @@ const SKILL_GROUPS = [
     group: {te:"🚗 రవాణా & డెలివరీ", en:"🚗 Transport & Delivery"},
     items: [
       {te:"కారు/ఆటో డ్రైవర్", en:"Car/auto driver"},
+      {te:"ఆటో డ్రైవర్", en:"Auto Driver"},
       {te:"లారీ డ్రైవర్", en:"Lorry driver"},
       {te:"క్యాబ్/బైక్ టాక్సీ డ్రైవర్", en:"Cab/bike taxi driver"},
       {te:"డెలివరీ ఎగ్జిక్యూటివ్", en:"Delivery executive"},
@@ -524,7 +525,6 @@ const SKILL_GROUPS = [
       {te:"మొబైల్/ఎలక్ట్రానిక్స్ రిపేర్", en:"Mobile/electronics repair"},
       {te:"టైలర్/దర్జీ", en:"Tailor"},
       {te:"బైక్/కారు మెకానిక్", en:"Bike/car mechanic"},
-      {te:"బైక్ మెకానిక్", en:"Bike mechanic"},
       {te:"CCTV/నెట్‌వర్క్ టెక్నీషియన్", en:"CCTV/network technician"},
       {te:"ఇంటర్నెట్/కేబుల్ కనెక్షన్", en:"Internet & Cable Connection"},
       {te:"టైర్ పంక్చర్ రిపేర్", en:"Tyre Puncture Repair"},
@@ -912,7 +912,6 @@ const SKILL_GROUPS_URBAN = [
       {te:"పెస్ట్ కంట్రోల్ వర్కర్", en:"Pest Control Worker"},
       {te:"వాటర్ ట్యాంక్ క్లీనింగ్", en:"Water Tank Cleaning"},
       {te:"బైక్/కారు మెకానిక్", en:"Bike / Car Mechanic"},
-      {te:"బైక్ మెకానిక్", en:"Bike Mechanic"},
       {te:"కారు వాషింగ్/డిటైలింగ్", en:"Car Washing / Detailing"},
       {te:"ఇంటర్నెట్/కేబుల్ కనెక్షన్", en:"Internet & Cable Connection"},
       {te:"టైర్ పంక్చర్ రిపేర్", en:"Tyre Puncture Repair"},
